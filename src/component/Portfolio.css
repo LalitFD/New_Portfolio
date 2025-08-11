@@ -1,0 +1,75 @@
+ .section {
+            scroll-margin-top: 4rem;
+        }
+
+        .bg-primary {
+            background-color: #3D52A0;
+        }
+
+        .bg-secondary {
+            background-color: #7091E6;
+        }
+
+        .bg-tertiary {
+            background-color: #8697C4;
+        }
+
+        .bg-quaternary {
+            background-color: #ADBBDA;
+        }
+
+        .bg-light {
+            background-color: #EDE8F5;
+        }
+
+        .text-primary {
+            color: #3D52A0;
+        }
+
+        .text-secondary {
+            color: #7091E6;
+        }
+
+        .text-tertiary {
+            color: #8697C4;
+        }
+
+        .text-quaternary {
+            color: #ADBBDA;
+        }
+
+        .text-light {
+            color: #EDE8F5;
+        }
+
+        .hover-bg-primary:hover {
+            background-color: #3D52A0;
+        }
+
+        .hover-bg-secondary:hover {
+            background-color: #7091E6;
+        }
+
+        .hover-bg-tertiary:hover {
+            background-color: #8697C4;
+        }
+
+        .hover-bg-quaternary:hover {
+            background-color: #ADBBDA;
+        }
+
+        .hover-text-primary:hover {
+            color: #3D52A0;
+        }
+
+        .hover-text-secondary:hover {
+            color: #7091E6;
+        }
+
+        .hover-text-tertiary:hover {
+            color: #8697C4;
+        }
+
+        .hover-text-quaternary:hover {
+            color: #ADBBDA;
+        }
